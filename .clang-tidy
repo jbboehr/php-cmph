@@ -1,0 +1,2 @@
+---
+Checks: '-misc-no-recursion,clang-analyzer-*,-clang-analyzer-cplusplus*'
